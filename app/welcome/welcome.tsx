@@ -91,6 +91,20 @@ export function Welcome() {
           </div>
         </div>
 
+
+
+
+
+        <div className="grid grid-cols-1 gap-4 max-w-xl mb-4 mx-5 text-xs">
+          <a className="rounded border-3 border-gray-200 relative overflow-hidden" href="/blog/making-a-synth" target="_blank" rel="noopenner noreferrer">
+            <img src="hardware-synth-head.png" className="hidden md:block hover:scale-108 transition duration-300"/>
+            <img src="hardware-synth-head2.png" className="md:hidden hover:scale-108 transition duration-300"/>
+            <div className="bg-gray-950/85 opacity-80 absolute bottom-0 p-2 text-center text-balance w-full">
+              <p>synth head! made in 2 weeks for halloween :D <a href="/blog/making-a-synth" className="text-[#FEE19F]" target="_blank" rel="noopenner noreferrer">[<span className="underline hover:decoration-wavy">read about how i made it here</span>]</a></p>
+            </div>
+          </a>
+        </div>
+
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4 max-w-xl mb-4 mx-5 text-xs">
           <a className="rounded border-3 border-gray-200 relative overflow-hidden" href="https://github.com/acornitum/outpost-badge" target="_blank" rel="noopenner noreferrer">
             <img src="hardware-outpost-badge.png" className="hover:scale-108 transition duration-300"/>
@@ -105,18 +119,27 @@ export function Welcome() {
               <p>one key macropad! fidget key but it actually works <a href="https://github.com/acornitum/snowflake" className="text-[#FEE19F]" target="_blank" rel="noopenner noreferrer">[<span className="underline hover:decoration-wavy">repo</span>]</a></p>
             </div>
           </a>
-          
         </div>
 
-        <div className="grid grid-cols-1 gap-4 max-w-xl mb-8 mx-5 text-xs">
-          <a className="rounded border-3 border-gray-200 relative overflow-hidden" href="/blog/making-a-synth" target="_blank" rel="noopenner noreferrer">
-            <img src="hardware-synth-head.png" className="hidden md:block hover:scale-108 transition duration-300"/>
-            <img src="hardware-synth-head2.png" className="md:hidden hover:scale-108 transition duration-300"/>
+
+        <div className="grid grid-cols-1 gap-4 max-w-xl mb-12 mx-5 text-xs">
+          <a className="rounded border-3 border-gray-200 relative overflow-hidden" href="https://github.com/acornitum/hemlock" target="_blank" rel="noopenner noreferrer">
+            <img src="hardware-hemlock.png" className="hidden md:block hover:scale-108 transition duration-300"/>
+            <img src="hardware-hemlock2.png" className="md:hidden hover:scale-108 transition duration-300"/>
             <div className="bg-gray-950/85 opacity-80 absolute bottom-0 p-2 text-center text-balance w-full">
-              <p>synth head! made in 2 weeks for halloween :D <a href="/blog/making-a-synth" className="text-[#FEE19F]" target="_blank" rel="noopenner noreferrer">[<span className="underline hover:decoration-wavy">read about how i made it here</span>]</a></p>
+              <p>stm32u0-based stopwatch with a sharp memory lcd display! <a href="https://github.com/acornitum/hemlock" className="text-[#FEE19F]" target="_blank" rel="noopenner noreferrer">[<span className="underline hover:decoration-wavy">repo</span>]</a></p>
             </div>
           </a>
         </div>
+
+
+
+
+
+
+
+
+
 
         <img src="/cat.png" className="w-64 md:w-96 md:my-6 hover:scale-101 transition"/>
 
